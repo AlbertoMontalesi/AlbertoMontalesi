@@ -3,7 +3,7 @@
   <tr>
     <td valign="top" width="55%">
       <h1>Alberto Montalesi</h1>
-      <p><strong>Senior Software Engineer · Technical Lead · Independent Product Builder</strong></p>
+      <p><strong>Senior Full Stack Software Developer  · Independent Product Builder</strong></p>
       <p>Italian software engineer based in Vietnam, with 8+ years of experience designing, building, and maintaining production software.</p>
       <p>My work spans enterprise SaaS platforms, cloud infrastructure, consumer applications, developer tools, and games. I enjoy solving complex engineering problems and taking ideas from architecture to production.</p>
       <p>
